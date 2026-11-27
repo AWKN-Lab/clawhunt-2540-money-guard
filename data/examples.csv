@@ -1,0 +1,121 @@
+id,kind,text,expected
+M01,money,本月意向客户预计签约租金 ¥120000,hit
+M02,money,会议室日租 ¥980,hit
+M03,money,租金 ¥5000/月起,hit
+M04,money,总价 ¥120 万，含 3 年服务,hit
+M05,money,押金 ¥10000，退租时返还,hit
+M06,money,工位单价 ¥800/人/月,hit
+M07,money,活动场地费 ¥3500/场,hit
+M08,money,优惠后 ¥7200/月,hit
+M09,money,定金 ¥2000 可抵租金,hit
+M10,money,年费 ¥88000，含会议室 20 小时,hit
+M11,money,场地租赁 ￥6500/月,hit
+M12,money,会议室 ￥300/小时,hit
+M13,money,会员费 ￥12000/年,hit
+M14,money,押金 ￥5000,hit
+M15,money,服务费 ￥800/次,hit
+M16,money,团购价 ￥1999/人,hit
+M17,money,月租金 RMB 12000,hit
+M18,money,12000 RMB/月，含物业费,hit
+M19,money,押金 RMB 20000,hit
+M20,money,预算 RMB 500000,hit
+M21,money,报价 RMB 880/工位/月,hit
+M22,money,年费 RMB 96000,hit
+M23,money,租金 CNY 9800/月,hit
+M24,money,CNY 150000 为年度合作价,hit
+M25,money,押金 CNY 10000,hit
+M26,money,服务费 CNY 500/次,hit
+M27,money,月租金 12000 元，含物业,hit
+M28,money,押金 20000 元，退租返还,hit
+M29,money,会议室 300 元/小时,hit
+M30,money,工位 800 元/人/月,hit
+M31,money,活动场地 3500 元/场,hit
+M32,money,定金 2000 元可抵租金,hit
+M33,money,年费 88000 元,hit
+M34,money,服务费 500 元/次,hit
+M35,money,租金 9800 元/月起,hit
+M36,money,优惠后每月 7200 元,hit
+M37,money,团购价 1999 元/人,hit
+M38,money,押一付三共 48000 元,hit
+M39,money,会议室 300 块一小时,hit
+M40,money,工位 800 块一个月,hit
+M41,money,场地费 3500 块一场,hit
+M42,money,定金 2000 块,hit
+M43,money,服务费 500 块一次,hit
+M44,money,月租 9800 块,hit
+M45,money,限时 8 折优惠,hit
+M46,money,年付享 9.5 折,hit
+M47,money,团购 7 折起,hit
+M48,money,续约 8.5 折,hit
+M49,money,开业活动全场 6 折,hit
+M50,money,老客户专享 9 折,hit
+M51,money,限时八折优惠,hit
+M52,money,年付享九折,hit
+M53,money,团购七五折起,hit
+M54,money,续约八五折,hit
+M55,money,限时优惠 20%，先到先得,hit
+M56,money,折扣 15%，仅限本周,hit
+M57,money,合同金额壹万元整,hit
+M58,money,押金贰仟元整,hit
+M59,money,年费伍万元整,hit
+M60,money,总价壹佰贰拾万元整,hit
+N01,non_money,场地面积 120 平方米,no_hit
+N02,non_money,会议室 45 平方米，可容纳 30 人,no_hit
+N03,non_money,办公室 200 平米,no_hit
+N04,non_money,共享区 80 平方米,no_hit
+N05,non_money,展厅面积 300 平米,no_hit
+N06,non_money,场地 150 平方米，层高 4 米,no_hit
+N07,non_money,工位区 90 平方米,no_hit
+N08,non_money,洽谈室 25 平米,no_hit
+N09,non_money,大厅 500 平方米,no_hit
+N10,non_money,仓库 60 平米,no_hit
+N11,non_money,面积 1000 平方米，共 3 层,no_hit
+N12,non_money,阳台 12 平方米,no_hit
+N13,non_money,活动容纳 100 人,no_hit
+N14,non_money,会议室可坐 30 人,no_hit
+N15,non_money,团队共 25 人,no_hit
+N16,non_money,培训容纳 80 人,no_hit
+N17,non_money,现场到场 120 人,no_hit
+N18,non_money,会员企业 100 家,no_hit
+N19,non_money,每日客流约 200 人,no_hit
+N20,non_money,讲座听众 150 人,no_hit
+N21,non_money,开放工位 50 个,no_hit
+N22,non_money,独立工位 20 个,no_hit
+N23,non_money,本层工位共 36 个,no_hit
+N24,non_money,固定工位 12 个,no_hit
+N25,non_money,新增工位 8 个,no_hit
+N26,non_money,工位区共 3 排,no_hit
+N27,non_money,共享工位 40 个,no_hit
+N28,non_money,预留工位 5 个,no_hit
+N29,non_money,租期 12 个月,no_hit
+N30,non_money,合同期 24 个月,no_hit
+N31,non_money,试用 3 个月,no_hit
+N32,non_money,合作周期 6 个月,no_hit
+N33,non_money,免租期 2 个月,no_hit
+N34,non_money,续约 12 个月,no_hit
+N35,non_money,服务期 36 个月,no_hit
+N36,non_money,考察期 1 个月,no_hit
+N37,non_money,活动日期 2026 年 12 月 28 日,no_hit
+N38,non_money,开业时间 2026 年 11 月 30 日,no_hit
+N39,non_money,截止日期 2026 年 12 月 31 日,no_hit
+N40,non_money,会议时间 2026 年 12 月 5 日 9:00,no_hit
+N41,non_money,入驻日期 2027 年 1 月 15 日,no_hit
+N42,non_money,合同签订于 2026 年 10 月 8 日,no_hit
+N43,non_money,活动从 2026 年 12 月 1 日开始,no_hit
+N44,non_money,展期 2026 年 12 月 20 日至 12 月 25 日,no_hit
+N45,non_money,办公室位于第 8 层,no_hit
+N46,non_money,会议室在 3 层,no_hit
+N47,non_money,大楼共 20 层,no_hit
+N48,non_money,接待处在 1 层,no_hit
+N49,non_money,展厅位于第 2 层,no_hit
+N50,non_money,仓库在负 1 层,no_hit
+N51,non_money,活动在 5 层举行,no_hit
+N52,non_money,办公室在 12 层,no_hit
+N53,non_money,会议室有 2 间,no_hit
+N54,non_money,停车位 30 个,no_hit
+N55,non_money,投影仪 4 台,no_hit
+N56,non_money,每日开放 12 小时,no_hit
+N57,non_money,会议室配备 1 面白板,no_hit
+N58,non_money,培训共 4 节课,no_hit
+N59,non_money,电话 010-12345678,no_hit
+N60,non_money,活动持续 3 天,no_hit

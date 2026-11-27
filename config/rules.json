@@ -1,0 +1,69 @@
+{
+  "allowlist": {
+    "cases": [
+      "面积：平方米 / 平米，如 120 平方米",
+      "人数：人，如 100 人",
+      "工位数：个，如 50 个工位",
+      "月数：个月，如 租期 12 个月",
+      "日期：如 2026 年 12 月 28 日",
+      "楼层：层，如 第 8 层"
+    ],
+    "note": "以下非金额数字不拦截：规则本身不含这些写法，测试逐条锁定。"
+  },
+  "content_patterns": [
+    {
+      "name": "currency_symbol",
+      "note": "货币符号",
+      "regex": "[¥￥]"
+    },
+    {
+      "name": "currency_code",
+      "note": "货币代码",
+      "regex": "\\b(RMB|CNY)\\b"
+    },
+    {
+      "name": "yuan_adjacent",
+      "note": "数字相邻的元/块",
+      "regex": "\\d+(\\.\\d+)?\\s*(元|块)"
+    },
+    {
+      "name": "discount_fold",
+      "note": "数字折扣，如 8 折、9.5 折",
+      "regex": "\\d+(\\.\\d+)?\\s*折"
+    },
+    {
+      "name": "discount_fold_cn",
+      "note": "中文数字折扣，如 八折、七五折",
+      "regex": "[一二三四五六七八九十]+\\s*折"
+    },
+    {
+      "name": "percent_discount",
+      "note": "百分比折扣，如 20% 折扣",
+      "regex": "\\d+(\\.\\d+)?\\s*%\\s*(折|优惠|折扣)"
+    },
+    {
+      "name": "percent_discount_prefix",
+      "note": "百分比折扣前置，如 优惠 20%",
+      "regex": "(折扣|优惠)\\s*\\d+(\\.\\d+)?\\s*%"
+    },
+    {
+      "name": "chinese_upper_amount",
+      "note": "中文大写金额，如 壹万元整",
+      "regex": "[壹贰叁肆伍陆柒捌玖拾佰仟]+[万亿]?[元圆]"
+    }
+  ],
+  "description": "金额拦截规则表。新增规则只改本文件，无需改代码；规则按名逐条命中并记录。",
+  "forbidden_field_names": [
+    "price",
+    "amount",
+    "total",
+    "discount",
+    "fee",
+    "cost"
+  ],
+  "forbidden_field_suffixes": [
+    "_fen",
+    "_yuan"
+  ],
+  "version": 1
+}

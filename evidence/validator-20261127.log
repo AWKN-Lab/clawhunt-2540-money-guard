@@ -1,0 +1,4 @@
+examples: 120 (money 60, non_money 60)
+money hit: 60/60
+non_money false positives: 0 (limit 2)
+VALIDATOR: PASS

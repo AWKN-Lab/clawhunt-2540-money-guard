@@ -1,0 +1,46 @@
+PY=.venv/bin/python (Python 3.12.3)
+TEST_PY=.venv/bin/python (pytest 9.2.0)
+=== 1/4 校验器：120 条样例命中 / 误报 ===
+examples: 120 (money 60, non_money 60)
+money hit: 60/60
+non_money false positives: 0 (limit 2)
+VALIDATOR: PASS
+=== 2/4 自测 pytest ===
+.................                                                        [100%]
+17 passed in 1.00s
+=== 3/4 变异自证 ===
+=== A 相：原仓 pytest ===
+17 passed in 0.60s
+=== B 相：删 currency_symbol 规则后必须变红 ===
+5 failed, 12 passed in 1.05s
+=== C 相：原仓数据未变 + pytest 再次全过 ===
+data/examples.csv SHA256 未变：7fd9be1ff91c881de51abc2cee493c55ade685982dbf6e9c309d8d537bf4e206
+17 passed in 0.62s
+MUTATION CHECK: PASS
+=== 4/4 MANIFEST 核验 ===
+./.github/workflows/ci.yml: OK
+./.gitignore: OK
+./ACCEPTANCE-EVIDENCE.md: OK
+./README.md: OK
+./config/rules.json: OK
+./data/examples.csv: OK
+./evidence/lint-20261127.log: OK
+./evidence/mutation-20261127.log: OK
+./evidence/pytest-20261127.log: OK
+./evidence/validator-20261127.log: OK
+./requirements.txt: OK
+./schemas/sai/pitch_summary.json: OK
+./schemas/sai/proposal_outline.json: OK
+./schemas/sai/visit_record.json: OK
+./scripts/lint_schemas.py: OK
+./scripts/mutation_check.py: OK
+./setup.sh: OK
+./src/money_guard/__init__.py: OK
+./src/money_guard/__main__.py: OK
+./src/money_guard/guard.py: OK
+./src/money_guard/runner.py: OK
+./tests/test_ac1_examples.py: OK
+./tests/test_ac2_lint.py: OK
+./tests/test_ac3_retry.py: OK
+./tests/test_guard_units.py: OK
+SELFTEST: PASS
