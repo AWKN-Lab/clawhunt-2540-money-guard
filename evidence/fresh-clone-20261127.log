@@ -1,0 +1,64 @@
+PY=python3.12 (Python 3.12.3)
+未找到能 import pytest 的解释器，尝试建本地 venv 并安装依赖...
+Collecting pytest>=8.0 (from -r requirements.txt (line 1))
+  Using cached pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting iniconfig>=2 (from pytest>=8.0->-r requirements.txt (line 1))
+  Using cached iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=24 (from pytest>=8.0->-r requirements.txt (line 1))
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.6 (from pytest>=8.0->-r requirements.txt (line 1))
+  Using cached pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.15 (from pytest>=8.0->-r requirements.txt (line 1))
+  Using cached pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Using cached pytest-9.2.0-py3-none-any.whl (411 kB)
+Using cached iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached pluggy-1.7.0-py3-none-any.whl (27 kB)
+Using cached pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Installing collected packages: pygments, pluggy, packaging, iniconfig, pytest
+Successfully installed iniconfig-2.3.1 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0
+TEST_PY=.venv/bin/python (pytest 9.2.0)
+=== 1/4 校验器：120 条样例命中 / 误报 ===
+examples: 120 (money 60, non_money 60)
+money hit: 60/60
+non_money false positives: 0 (limit 2)
+VALIDATOR: PASS
+=== 2/4 自测 pytest ===
+.................                                                        [100%]
+17 passed in 0.58s
+=== 3/4 变异自证 ===
+=== A 相：原仓 pytest ===
+17 passed in 0.56s
+=== B 相：删 currency_symbol 规则后必须变红 ===
+5 failed, 12 passed in 0.77s
+=== C 相：原仓数据未变 + pytest 再次全过 ===
+data/examples.csv SHA256 未变：7fd9be1ff91c881de51abc2cee493c55ade685982dbf6e9c309d8d537bf4e206
+17 passed in 0.61s
+MUTATION CHECK: PASS
+=== 4/4 MANIFEST 核验 ===
+./.github/workflows/ci.yml: OK
+./.gitignore: OK
+./ACCEPTANCE-EVIDENCE.md: OK
+./README.md: OK
+./config/rules.json: OK
+./data/examples.csv: OK
+./evidence/lint-20261127.log: OK
+./evidence/mutation-20261127.log: OK
+./evidence/pytest-20261127.log: OK
+./evidence/validator-20261127.log: OK
+./requirements.txt: OK
+./schemas/sai/pitch_summary.json: OK
+./schemas/sai/proposal_outline.json: OK
+./schemas/sai/visit_record.json: OK
+./scripts/lint_schemas.py: OK
+./scripts/mutation_check.py: OK
+./setup.sh: OK
+./src/money_guard/__init__.py: OK
+./src/money_guard/__main__.py: OK
+./src/money_guard/guard.py: OK
+./src/money_guard/runner.py: OK
+./tests/test_ac1_examples.py: OK
+./tests/test_ac2_lint.py: OK
+./tests/test_ac3_retry.py: OK
+./tests/test_guard_units.py: OK
+SELFTEST: PASS
